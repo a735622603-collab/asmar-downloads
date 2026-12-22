@@ -12,22 +12,22 @@
     <img src="https://img.shields.io/github/stars/a735622603-collab/asmar-downloads?style=for-the-badge&logo=github&color=e6ba66&labelColor=111827&label=Stars" alt="GitHub Stars" />
   </a>
   <a href="https://asmar-ar.com/">
-    <img src="https://img.shields.io/badge/مكتبة_التعريبات-149_لعبة-5eead4?style=for-the-badge&labelColor=111827" alt="149+ Games" />
+    <img src="https://img.shields.io/badge/Games-149%2B_Arabic-5eead4?style=for-the-badge&labelColor=111827" alt="149+ Arabic Games" />
   </a>
   <a href="https://asmar-ar.com/">
-    <img src="https://img.shields.io/badge/الموقع-asmar--ar.com-c89d4e?style=for-the-badge&labelColor=111827" alt="Website" />
+    <img src="https://img.shields.io/badge/Website-asmar--ar.com-c89d4e?style=for-the-badge&labelColor=111827" alt="Website" />
   </a>
 </p>
 
 <p>
   <a href="https://discord.com/invite/UzUvGESXmj">
-    <img src="https://img.shields.io/badge/Discord-انضم_لمجتمع_أسمر-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+    <img src="https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
   <a href="https://x.com/AsmarGamesAR">
     <img src="https://img.shields.io/badge/X-@AsmarGamesAR-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="https://www.youtube.com/channel/UCC2fA4ifHKlyT1bYcHnOfwA">
-    <img src="https://img.shields.io/badge/YouTube-قناة_أسمر-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+    <img src="https://img.shields.io/badge/YouTube-Asmar_Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
 </p>
 
