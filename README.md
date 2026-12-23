@@ -8,11 +8,11 @@
 ### Asmar Team — Arabic Video Game Localization Hub
 
 <p>
-  <a href="https://github.com/a735622603-collab/asmar-downloads/stargazers">
-    <img src="https://img.shields.io/github/stars/a735622603-collab/asmar-downloads?style=for-the-badge&logo=github&color=e6ba66&labelColor=111827&label=Stars" alt="GitHub Stars" />
+  <a href="https://github.com/asmar2027/asmar-downloads/stargazers">
+    <img src="https://img.shields.io/github/stars/asmar2027/asmar-downloads?style=for-the-badge&logo=github&color=e6ba66&labelColor=111827&label=Stars" alt="GitHub Stars" />
   </a>
   <a href="https://asmar-ar.com/">
-    <img src="https://img.shields.io/badge/Games-149%2B_Arabic-5eead4?style=for-the-badge&labelColor=111827" alt="149+ Arabic Games" />
+    <img src="https://img.shields.io/badge/Games-150%2B_Arabic-5eead4?style=for-the-badge&labelColor=111827" alt="150+ Arabic Games" />
   </a>
   <a href="https://asmar-ar.com/">
     <img src="https://img.shields.io/badge/Website-asmar--ar.com-c89d4e?style=for-the-badge&labelColor=111827" alt="Website" />
@@ -44,7 +44,7 @@
 
 ## 🎮 نبذة عن مكتبة أسمر للتعريب
 
-**فريق أسمر للتعريب** يقدّم مكتبة عربية متكاملة تضم أكثر من **149 لعبة معرّبة مجاناً** بالعربية الفصحى السليمة، مع عناية دقيقة بجمال الخطوط العربية وتصميم الواجهات وتعريب الشعارات وتجربة اللعب الكاملة على مختلف المنصات.
+**فريق أسمر للتعريب** يقدّم مكتبة عربية متكاملة تضم أكثر من **150 لعبة معرّبة مجاناً** بالعربية الفصحى السليمة، مع عناية دقيقة بجمال الخطوط العربية وتصميم الواجهات وتعريب الشعارات وتجربة اللعب الكاملة على مختلف المنصات.
 
 ### ✨ أبرز ما يميّز تعريبات فريق أسمر
 - **تعريب شامل بالعربية الفصحى السليمة:** القصة الرئيسية، الحوارات، المهام، القوائم، المهارات، الأسلحة، والتلميحات.
@@ -60,7 +60,7 @@
 
 ## 🌐 تصفّح المكتبة الكاملة وحمّل مباشرةً
 
-للحصول على أحدث الإصدارات، وشرح التثبيت لكل لعبة، والبحث السريع بين جميع الألعاب المعرّبة (**149 لعبة**):
+للحصول على أحدث الإصدارات، وشرح التثبيت لكل لعبة، والبحث السريع بين جميع الألعاب المعرّبة (**150 لعبة**):
 
 👉 **الموقع المباشر:** [https://asmar-ar.com](https://asmar-ar.com/)
 
@@ -68,13 +68,14 @@
 
 | اللعبة | المنصات | أحدث إصدار | صفحة التحميل |
 | :--- | :--- | :---: | :---: |
+| **Starfield** | Steam / Xbox Game Pass / Steam Deck / Linux / Windows PC | `v2026.12.22.1` | [فتح صفحة التعريب](https://asmar-ar.com/?g=starfield) |
 | **CODE VEIN II** | Steam / Steam Deck / Linux / Windows PC | `v2026.12.21.1` | [فتح صفحة التعريب](https://asmar-ar.com/?g=code-vein-ii) |
-| **Wuthering Waves** | Steam / Official Launcher / Epic / Steam Deck / Linux / Windows PC | `v2026.12.22.4` | [فتح صفحة التعريب](https://asmar-ar.com/?g=wuthering-waves) |
+| **Wuthering Waves** | Steam / Official Launcher / Epic / Steam Deck / Linux / Windows PC | `v2026.12.22.5` | [فتح صفحة التعريب](https://asmar-ar.com/?g=wuthering-waves) |
 | **Genshin Impact** | HoYoPlay / Epic / Steam Deck / Linux / Windows PC | `v2026.12.17.1` | [فتح صفحة التعريب](https://asmar-ar.com/?g=genshin-impact) |
 | **Honkai: Star Rail** | HoYoPlay / Epic / Steam Deck / Linux / Windows PC | `v2026.12.17.2` | [فتح صفحة التعريب](https://asmar-ar.com/?g=honkai-star-rail) |
 | **Zenless Zone Zero** | HoYoPlay / Epic / Steam Deck / Linux / Windows PC | `v2026.12.20.2` | [فتح صفحة التعريب](https://asmar-ar.com/?g=zenless-zone-zero) |
-| **Silver Palace** | Standalone / Steam Deck / Linux / Windows PC | `v2026.12.19.2` | [فتح صفحة التعريب](https://asmar-ar.com/?g=silver_palace) |
-| **Path of Exile 2** | Steam / Standalone / Steam Deck / Linux / Windows PC | `v2026.12.22.1` | [فتح صفحة التعريب](https://asmar-ar.com/?g=poe2) |
+| **Silver Palace** | Standalone / Steam Deck / Linux / Windows PC | `v2026.12.22.1` | [فتح صفحة التعريب](https://asmar-ar.com/?g=silver_palace) |
+| **Path of Exile 2** | Steam / Standalone / Steam Deck / Linux / Windows PC | `v2026.12.23.1` | [فتح صفحة التعريب](https://asmar-ar.com/?g=poe2) |
 | **Black Myth: Wukong** | Steam / Epic / WeGame / Steam Deck / Linux / Windows PC | `v2026.12.10.1` | [فتح صفحة التعريب](https://asmar-ar.com/?g=black-myth-wukong) |
 | **Grand Theft Auto VI** | Steam / Rockstar / Epic / Steam Deck / Linux / Windows PC | `v2026.12.21.1` | [فتح صفحة التعريب](https://asmar-ar.com/?g=grand-theft-auto-vi) |
 | **FINAL FANTASY VII REBIRTH** | Steam / Epic / Steam Deck / Linux / Windows PC | `v2026.11.28.6` | [فتح صفحة التعريب](https://asmar-ar.com/?g=final-fantasy-vii-rebirth) |
@@ -84,7 +85,7 @@
 | **SILENT HILL: Townfall** | Steam / PC | `v2026.12.20.1` | [فتح صفحة التعريب](https://asmar-ar.com/?g=silent-hill-townfall) |
 | **The Last of Us™ Part I** | Steam / Windows PC | `v2026.11.22.1` | [فتح صفحة التعريب](https://asmar-ar.com/?g=the-last-of-us-part-i) |
 
-*(تصفّح جميع الألعاب الـ **149** من خلال المكتبة على [asmar-ar.com](https://asmar-ar.com/))*
+*(تصفّح جميع الألعاب الـ **150** من خلال المكتبة على [asmar-ar.com](https://asmar-ar.com/))*
 
 ---
 
@@ -100,7 +101,7 @@
 
 ## 🌍 About Asmar Localization Team
 
-**Asmar Team** provides free, high-quality Modern Standard Arabic localizations for **149+ games** across **Windows PC, Steam Deck / Linux, Android, and select consoles**, featuring custom Arabic typography, localized logos, one-click smart installers, and full one-click original-file restoration.
+**Asmar Team** provides free, high-quality Modern Standard Arabic localizations for **150+ games** across **Windows PC, Steam Deck / Linux, Android, and select consoles**, featuring custom Arabic typography, localized logos, one-click smart installers, and full one-click original-file restoration.
 
 - Browse the full library: **[asmar-ar.com](https://asmar-ar.com/)**
 - If you enjoy our Arabic localizations, please consider giving this repository a **⭐ Star** to support the community!
